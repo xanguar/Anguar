@@ -1,0 +1,80 @@
+# Archivos y carpetas de Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compilación y binarios
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Archivos de build y publicación
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+*.vspscc
+*.vssscc
+*.dbmdl
+*.bak
+*.sql
+
+# Archivos de configuración locales
+*.config
+*.local
+*.launchSettings.json
+
+# Archivos de paquetes NuGet
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+project.lock.json
+
+# Archivos de dependencias
+node_modules/
+bower_components/
+
+# Archivos de test y cobertura
+TestResults/
+*.coverage
+*.coveragexml
+*.testsettings
+*.trx
+
+# Archivos de publicación web
+publish/
+*.Publish.xml
+*.pubxml
+*.publishproj
+
+# Archivos de IDE adicionales
+*.swp
+*.tmp
+*.temp
+*.ide
+*.sln.ide
+
+# Archivos de sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archivos de MacOS (si trabajás cross-platform)
+.DS_Store
+
+# Archivos de Linux
+*.swp
+*~
+
+# Archivos de Docker y contenedores
+docker-compose.override.yml
